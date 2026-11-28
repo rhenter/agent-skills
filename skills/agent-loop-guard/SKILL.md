@@ -18,6 +18,8 @@ Complete the task with observable evidence. Never invent progress or execution.
   check; broaden only when the change or evidence warrants it.
 - Delegate only when it reduces total work, including coordination and context cost.
 - Keep the final response short: result, validation performed, and real pending items.
+- If any task is taking too long, cause validation problems. the task should fail and inform the problem. To avoid consuming too much time and tokens
+
 
 ## Keep one compact record
 
